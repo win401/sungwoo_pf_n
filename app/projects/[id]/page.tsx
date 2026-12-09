@@ -65,7 +65,7 @@ export default async function ProjectDetailPage({ params }: ProjectDetailPagePro
                   rel="noreferrer"
                   className="inline-flex items-center gap-2 rounded-md bg-[#2F6F4E] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#1E4F3A]"
                 >
-                  서비스 보기 <FaArrowUpRightFromSquare aria-hidden />
+                  {project.liveLabel ?? "서비스 보기"} <FaArrowUpRightFromSquare aria-hidden />
                 </a>
               )}
               {project.githubUrl && (
@@ -75,7 +75,7 @@ export default async function ProjectDetailPage({ params }: ProjectDetailPagePro
                   rel="noreferrer"
                   className="inline-flex items-center gap-2 rounded-md border border-black/15 bg-white px-4 py-2.5 text-sm font-semibold text-black/75 transition-colors hover:bg-black/5"
                 >
-                  GitHub <FaGithub aria-hidden />
+                  {project.githubLabel ?? "GitHub"} <FaGithub aria-hidden />
                 </a>
               )}
             </div>

@@ -22,6 +22,8 @@ export type Project = {
   learnings?: string;
   githubUrl?: string;
   liveUrl?: string;
+  liveLabel?: string;
+  githubLabel?: string;
   statusNote?: string;
   process?: { title: string; body: string }[];
   scopeNote?: string;
@@ -180,7 +182,11 @@ export const projects: Project[] = [
     imageSrc: "/images/dispatch-devices-mockup.png",
     imageFit: "contain",
     tags: ["Next.js", "TypeScript", "React", "Tailwind", "Supabase"],
-    githubUrl: "https://github.com/win401/bus-log-project",
+    githubUrl: "https://github.com/win401/bus-log-demo",
+    githubLabel: "데모 코드",
+    liveUrl: "https://bus-log-demo.vercel.app/",
+    liveLabel: "데모 체험",
+    statusNote: "공개 데모는 가상 데이터로 배차·실적 입력·관리자 확인을 체험하는 축소 버전입니다. 노선 추가·편집과 운영 DB·실제 알림 연동은 제외했으며, 공개 GitHub도 데모 전용 코드입니다. 아래 설명은 원본 프로젝트의 구현 범위를 다룹니다.",
     summary: "관리자의 배차 전달부터 기사의 운행 기록, 월말 엑셀 출력까지 연결하는 개인 웹 프로젝트입니다. 관리자용 PC 화면과 기사용 모바일 화면을 사용 목적에 맞게 구성했습니다.",
     role: "현장에서 본 업무 흐름을 바탕으로 필요한 화면과 기능을 기획했습니다. 관리자·기사 UI, Supabase 데이터 연결과 운행 상태 처리를 구현했습니다.",
     problem: "배차를 메시지로 전달하고 운행 실적을 별도로 기록하면, 전달한 내용과 실제 진행 상태를 다시 맞춰봐야 합니다. 같은 정보를 반복 입력하는 과정을 줄이고 관리자와 기사가 같은 운행 상태를 확인하도록 배차·실적·정산용 기록을 연결했습니다.",
