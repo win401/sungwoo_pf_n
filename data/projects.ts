@@ -271,6 +271,7 @@ export const projects: Project[] = [
     imageFit: "contain",
     tags: ["Next.js", "TypeScript", "Supabase", "AI SDK"],
     githubUrl: "https://github.com/win401/seller_detailPage_automation",
+    liveUrl: "https://seller-detail-page-automation.vercel.app/",
     summary: "상품 정보와 이미지를 상세페이지 초안으로 만들고, 문구·구성을 편집해 PNG 묶음으로 내보내는 제작 도구입니다. 인공지능사관학교 팀 프로젝트로, 생성 결과를 사용자가 수정·저장하는 흐름을 구성했습니다.",
     role: "초보 셀러의 상세페이지 제작 흐름 기획과 입력 폼·편집 화면·저장·내보내기 구현에 참여했습니다. AI 출력 형식과 화면 렌더링을 연결하고 편집 상태·생성 출처 표시를 다뤘습니다.",
     problem: "상품 사진과 특징이 있어도 설명 순서와 판매 문구를 만드는 일은 별도의 작업입니다. AI가 긴 문구를 한 번 생성하는 것만으로는 셀러가 원하는 결과를 만들기 어렵다고 보고, 초안을 수정하고 저장한 뒤 판매용 이미지로 가져가는 과정까지 연결하는 것을 목표로 했습니다.",
